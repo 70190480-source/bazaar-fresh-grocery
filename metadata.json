@@ -1,0 +1,6 @@
+{
+  "name": "Bazaar Fresh — Online Grocery Store",
+  "description": "Responsive online grocery storefront in PKR with category filtering, search, slide-out cart drawer, checkout modal, Dockerfile, and Jenkinsfile.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

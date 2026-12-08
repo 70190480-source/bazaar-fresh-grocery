@@ -1,0 +1,16 @@
+node_modules
+dist
+.git
+.gitignore
+.env
+.env.*
+Jenkinsfile
+README.md
+package.json
+package-lock.json
+tsconfig.json
+vite.config.ts
+metadata.json
+src/App.tsx
+src/main.tsx
+src/index.css

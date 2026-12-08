@@ -1,0 +1,453 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bazaar Fresh — Online Grocery Store</title>
+    <meta
+      name="description"
+      content="Fresh farm produce, artisan bakery, cold-pressed beverages, and household essentials delivered across Lahore, Karachi, and Islamabad in PKR."
+    />
+    <meta property="og:title" content="Bazaar Fresh — Online Grocery Store" />
+    <meta
+      property="og:description"
+      content="Fresh farm produce, artisan bakery, cold-pressed beverages, and household essentials delivered across Lahore, Karachi, and Islamabad in PKR."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#catalog">Skip to groceries</a>
+
+    <!-- Top Navigation Bar (3-Zone Contract) -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand-wordmark">Bazaar Fresh</a>
+
+        <nav class="primary-nav" aria-label="Grocery Categories">
+          <a href="#catalog" class="nav-link" data-nav-category="Fruits & Vegetables">Produce</a>
+          <a href="#catalog" class="nav-link" data-nav-category="Dairy & Bakery">Dairy &amp; Bakery</a>
+          <a href="#catalog" class="nav-link" data-nav-category="Beverages">Beverages</a>
+          <a href="#catalog" class="nav-link" data-nav-category="Household Essentials">Household</a>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            type="button"
+            id="open-cart-btn"
+            class="cart-trigger-btn"
+            aria-haspopup="dialog"
+            aria-controls="cart-drawer"
+            aria-expanded="false"
+          >
+            <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 4h2l2.4 10.5a1.5 1.5 0 0 0 1.46 1.17h8.72a1.5 1.5 0 0 0 1.46-1.15L21 7.5H6.2" />
+              <circle cx="9.5" cy="19.5" r="1.25" />
+              <circle cx="17.5" cy="19.5" r="1.25" />
+            </svg>
+            <span>Cart (<span id="header-cart-count" class="tabular-nums">0</span>)</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- Storefront Hero -->
+      <section class="hero-section">
+        <div class="container">
+          <div class="hero-grid">
+            <div class="hero-copy">
+              <p class="hero-kicker">Lahore · Karachi · Islamabad</p>
+              <h1 class="hero-title">Daily harvest and pantry staples, priced fairly in PKR.</h1>
+              <p class="hero-subtitle">
+                Orchard mangoes, morning-baked sourdough, cold-pressed juices, and plant-based home care brought straight to your doorstep in insulated crates.
+              </p>
+              <div class="hero-cta-row">
+                <a href="#catalog" class="btn btn-primary">Shop Fresh Groceries</a>
+                <a href="#delivery-standards" class="btn btn-ghost">Delivery &amp; COD Terms</a>
+              </div>
+            </div>
+
+            <div class="hero-media-frame">
+              <img
+                src="./src/assets/images/hero_grocery_market_1796740582646.jpg"
+                alt="Wooden crate filled with fresh mangoes, heirloom tomatoes, artisan sourdough, glass milk bottles, and fresh herbs on a sunlit counter"
+                referrerpolicy="no-referrer"
+                class="hero-image"
+              />
+            </div>
+          </div>
+
+          <!-- 4-Column Service Strip -->
+          <div id="delivery-standards" class="service-strip" aria-label="Store commitments">
+            <div class="service-item">
+              <p class="service-label">Dispatch Speed</p>
+              <p class="service-value tabular-nums">Under 3 Hours</p>
+            </div>
+            <div class="service-item">
+              <p class="service-label">Free Delivery Over</p>
+              <p class="service-value tabular-nums">PKR 3,000</p>
+            </div>
+            <div class="service-item">
+              <p class="service-label">Payment Options</p>
+              <p class="service-value">COD, Raast &amp; Card</p>
+            </div>
+            <div class="service-item">
+              <p class="service-label">Freshness Window</p>
+              <p class="service-value">Harvested Within 24h</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Catalog & Controls -->
+      <section id="catalog" class="catalog-section" aria-labelledby="catalog-heading">
+        <div class="container">
+          <div class="catalog-header">
+            <div>
+              <h2 id="catalog-heading" class="section-title">Weekly Grocery Market</h2>
+              <p class="section-subtitle">
+                Filter by aisle or search by item name. All prices include applicable taxes.
+              </p>
+            </div>
+
+            <div class="catalog-controls-right">
+              <div class="search-box">
+                <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <circle cx="11" cy="11" r="7" />
+                  <path stroke-linecap="round" d="m20 20-3.5-3.5" />
+                </svg>
+                <label for="search-input" class="sr-only">Search grocery products</label>
+                <input
+                  type="search"
+                  id="search-input"
+                  class="search-input"
+                  placeholder="Search mangoes, sourdough, milk, soap..."
+                  autocomplete="off"
+                />
+                <button
+                  type="button"
+                  id="clear-search-btn"
+                  class="clear-search-btn"
+                  aria-label="Clear search"
+                  hidden
+                >
+                  &times;
+                </button>
+              </div>
+
+              <div class="sort-box">
+                <label for="sort-select" class="sr-only">Sort products</label>
+                <select id="sort-select" class="sort-select">
+                  <option value="featured">Sort: Featured</option>
+                  <option value="price-asc">Price: Low to High</option>
+                  <option value="price-desc">Price: High to Low</option>
+                  <option value="name-asc">Name: A to Z</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category Filter Bar -->
+          <div class="filter-bar" role="tablist" aria-label="Filter by product category">
+            <button type="button" role="tab" aria-selected="true" class="filter-tab is-active" data-category="All">
+              All Items
+            </button>
+            <button type="button" role="tab" aria-selected="false" class="filter-tab" data-category="Fruits & Vegetables">
+              Fruits &amp; Vegetables
+            </button>
+            <button type="button" role="tab" aria-selected="false" class="filter-tab" data-category="Dairy & Bakery">
+              Dairy &amp; Bakery
+            </button>
+            <button type="button" role="tab" aria-selected="false" class="filter-tab" data-category="Beverages">
+              Beverages
+            </button>
+            <button type="button" role="tab" aria-selected="false" class="filter-tab" data-category="Household Essentials">
+              Household Essentials
+            </button>
+          </div>
+
+          <div class="catalog-status-bar">
+            <p id="results-summary" class="results-summary tabular-nums">Showing 12 items</p>
+            <button type="button" id="reset-filters-btn" class="reset-filters-btn" hidden>
+              Reset filters
+            </button>
+          </div>
+
+          <!-- Product Grid -->
+          <div id="product-grid" class="product-grid" aria-live="polite"></div>
+
+          <!-- Empty Search State -->
+          <div id="empty-catalog" class="empty-catalog" hidden>
+            <p class="empty-catalog-title">No matching groceries found</p>
+            <p class="empty-catalog-copy">
+              Try a broader term or switch back to all categories to browse our full stock.
+            </p>
+            <button type="button" id="empty-reset-btn" class="btn btn-primary">
+              Show All Groceries
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sourcing & Quality Note -->
+      <section class="story-section" aria-labelledby="story-heading">
+        <div class="container story-grid">
+          <div>
+            <p class="story-kicker">Direct Cold-Chain Sourcing</p>
+            <h2 id="story-heading" class="section-title">Packed to order every morning before dawn.</h2>
+          </div>
+          <div class="story-body">
+            <p>
+              Every crate leaves our local distribution hubs in chilled reusable totes. Produce is sourced directly from partner orchards in Sindh, Punjab, and Gilgit-Baltistan without warehouse delays, and dairy is bottled in returnable glass within hours of milking.
+            </p>
+            <p class="story-meta">
+              Customer Care: +92 (42) 3578-9012 &middot; Daily 7:00 AM &ndash; 11:00 PM PKT
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <span class="footer-logo">Bazaar Fresh</span>
+          <p class="footer-copy">&copy; 2026 Bazaar Fresh Grocers. All prices in Pakistani Rupees (PKR).</p>
+        </div>
+        <div class="footer-links">
+          <a href="#catalog" data-nav-category="Fruits & Vegetables">Produce</a>
+          <a href="#catalog" data-nav-category="Dairy & Bakery">Dairy &amp; Bakery</a>
+          <a href="#catalog" data-nav-category="Beverages">Beverages</a>
+          <a href="#catalog" data-nav-category="Household Essentials">Household</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Slide-out Cart Drawer -->
+    <div id="cart-backdrop" class="drawer-backdrop" hidden></div>
+    <aside
+      id="cart-drawer"
+      class="cart-drawer"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="cart-drawer-title"
+      aria-hidden="true"
+    >
+      <div class="cart-drawer-header">
+        <div>
+          <h2 id="cart-drawer-title" class="cart-drawer-title">Your Grocery Basket</h2>
+          <p id="cart-drawer-subtitle" class="cart-drawer-subtitle tabular-nums">0 items</p>
+        </div>
+        <button type="button" id="close-cart-btn" class="icon-close-btn" aria-label="Close cart drawer">
+          &times;
+        </button>
+      </div>
+
+      <div id="delivery-progress-banner" class="delivery-progress-banner">
+        <p id="delivery-progress-text" class="delivery-progress-text">
+          Free delivery on orders of PKR 3,000 or more.
+        </p>
+        <div class="delivery-progress-track" aria-hidden="true">
+          <div id="delivery-progress-fill" class="delivery-progress-fill"></div>
+        </div>
+      </div>
+
+      <div id="cart-items-container" class="cart-items-container"></div>
+
+      <div id="cart-empty-state" class="cart-empty-state">
+        <p class="cart-empty-title">Your basket is empty</p>
+        <p class="cart-empty-copy">Add fresh produce, bakery items, or household staples to calculate your bill.</p>
+        <button type="button" id="continue-shopping-btn" class="btn btn-primary">
+          Browse Groceries
+        </button>
+      </div>
+
+      <div id="cart-footer" class="cart-drawer-footer" hidden>
+        <dl class="bill-breakdown">
+          <div class="bill-row">
+            <dt>Subtotal</dt>
+            <dd id="cart-subtotal" class="tabular-nums">PKR 0</dd>
+          </div>
+          <div class="bill-row">
+            <dt>Delivery Fee</dt>
+            <dd id="cart-delivery" class="tabular-nums">PKR 200</dd>
+          </div>
+          <div class="bill-row bill-total-row">
+            <dt>Total Bill</dt>
+            <dd id="cart-total" class="tabular-nums">PKR 0</dd>
+          </div>
+        </dl>
+
+        <div class="cart-footer-actions">
+          <button type="button" id="clear-cart-btn" class="btn btn-ghost btn-sm">
+            Clear Basket
+          </button>
+          <button type="button" id="open-checkout-btn" class="btn btn-primary btn-full">
+            Proceed to Checkout
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Checkout Modal -->
+    <div id="checkout-backdrop" class="modal-backdrop" hidden>
+      <div
+        id="checkout-modal"
+        class="checkout-modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="checkout-modal-title"
+      >
+        <div class="modal-header">
+          <div>
+            <h2 id="checkout-modal-title" class="modal-title">Delivery Checkout</h2>
+            <p class="modal-subtitle">Complete your address and payment preference below.</p>
+          </div>
+          <button type="button" id="close-checkout-btn" class="icon-close-btn" aria-label="Close checkout modal">
+            &times;
+          </button>
+        </div>
+
+        <!-- Form View -->
+        <form id="checkout-form" class="checkout-form" novalidate>
+          <div class="checkout-summary-bar">
+            <div>
+              <span class="summary-label">Order Summary</span>
+              <p id="checkout-items-summary" class="summary-meta tabular-nums">0 items</p>
+            </div>
+            <div class="summary-total-block">
+              <span class="summary-label">Payable Total</span>
+              <p id="checkout-total-display" class="summary-total tabular-nums">PKR 0</p>
+            </div>
+          </div>
+
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="customer-name">Full Name</label>
+              <input
+                type="text"
+                id="customer-name"
+                name="name"
+                placeholder="e.g., Ayesha Tariq"
+                required
+              />
+              <span class="field-error" id="error-name"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="customer-phone">Mobile Number</label>
+              <input
+                type="tel"
+                id="customer-phone"
+                name="phone"
+                placeholder="0300-1234567"
+                required
+              />
+              <span class="field-error" id="error-phone"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="customer-city">City</label>
+              <select id="customer-city" name="city" required>
+                <option value="Lahore">Lahore</option>
+                <option value="Karachi">Karachi</option>
+                <option value="Islamabad">Islamabad</option>
+                <option value="Rawalpindi">Rawalpindi</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="delivery-slot">Preferred Delivery Window</label>
+              <select id="delivery-slot" name="slot" required>
+                <option value="Express (2–3 hours)">Express (2–3 hours)</option>
+                <option value="Evening (5:00 PM – 8:00 PM)">Evening (5:00 PM – 8:00 PM)</option>
+                <option value="Tomorrow Morning (8:00 AM – 11:00 AM)">Tomorrow Morning (8:00 AM – 11:00 AM)</option>
+              </select>
+            </div>
+
+            <div class="form-field form-field-full">
+              <label for="customer-address">Street Address &amp; House / Flat Number</label>
+              <input
+                type="text"
+                id="customer-address"
+                name="address"
+                placeholder="House 14-B, Street 6, Gulberg III"
+                required
+              />
+              <span class="field-error" id="error-address"></span>
+            </div>
+
+            <div class="form-field form-field-full">
+              <label for="payment-method">Payment Method</label>
+              <select id="payment-method" name="payment" required>
+                <option value="Cash on Delivery (COD)">Cash on Delivery (COD)</option>
+                <option value="Raast / Bank Transfer">Raast / Bank Transfer</option>
+                <option value="Debit / Credit Card">Debit / Credit Card</option>
+              </select>
+            </div>
+
+            <div class="form-field form-field-full">
+              <label for="delivery-notes">Delivery Instructions (Optional)</label>
+              <textarea
+                id="delivery-notes"
+                name="notes"
+                rows="2"
+                placeholder="Gate bell code, call upon arrival, etc."
+              ></textarea>
+            </div>
+          </div>
+
+          <div class="modal-actions">
+            <button type="button" id="cancel-checkout-btn" class="btn btn-ghost">
+              Back to Cart
+            </button>
+            <button type="submit" class="btn btn-primary">
+              Place Order
+            </button>
+          </div>
+        </form>
+
+        <!-- Order Confirmation Receipt -->
+        <div id="order-confirmation" class="order-confirmation" hidden>
+          <div class="confirmation-header">
+            <div class="confirmation-check" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m5 13 4 4L19 7" />
+              </svg>
+            </div>
+            <div>
+              <p class="confirmation-kicker">Order Confirmed</p>
+              <h3 id="confirmed-order-id" class="confirmation-title tabular-nums">Order #BF-1042</h3>
+            </div>
+          </div>
+
+          <p id="confirmed-summary-copy" class="confirmation-copy">
+            Your groceries are being packed for dispatch.
+          </p>
+
+          <dl id="confirmed-details" class="confirmed-details"></dl>
+
+          <div class="modal-actions">
+            <button type="button" id="done-order-btn" class="btn btn-primary btn-full">
+              Continue Shopping
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Live Region Toast Feedback -->
+    <div id="toast-notification" class="toast-notification" role="status" aria-live="polite" hidden></div>
+
+    <script type="module" src="./script.js"></script>
+  </body>
+</html>
